@@ -1,0 +1,148 @@
+.artisans {
+  padding: 6rem 2rem;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 4rem;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 3rem;
+  }
+}
+
+.subtitle {
+  color: var(--on-surface-variant);
+}
+
+.viewAllBtn {
+  display: none;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  transition: transform 0.3s ease;
+}
+
+@media (min-width: 768px) {
+  .viewAllBtn {
+    display: flex;
+  }
+}
+
+.viewAllBtn:hover {
+  transform: translateX(8px);
+}
+
+.carousel {
+  display: flex;
+  gap: 2rem;
+  padding-bottom: 2rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  min-width: 320px;
+  flex: 0 0 auto;
+}
+
+@media (min-width: 768px) {
+  .card {
+    min-width: 400px;
+  }
+}
+
+.imageContainer {
+  position: relative;
+  height: 500px;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.card:hover .image {
+  transform: scale(1.05);
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: 1rem;
+  padding: 1.5rem;
+  background-color: rgba(15, 23, 42, 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 1.5rem;
+  color: white;
+}
+
+.artisanName {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.artisanDetails {
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 0.75rem;
+}
+
+.labelGroup {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.premiumLabel {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.625rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.025em;
+}
+
+.ratingGroup {
+  display: flex;
+  align-items: center;
+  color: var(--secondary-container);
+  gap: 0.25rem;
+}
+
+.ratingText {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: white;
+}

@@ -1,0 +1,124 @@
+.testimonials {
+  padding: 6rem 2rem;
+  background-color: var(--primary-container);
+  color: white;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  gap: 4rem;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 3rem;
+  }
+}
+
+.quote {
+  position: relative;
+  margin: 0;
+}
+
+.quoteIcon {
+  font-size: 3.75rem;
+  color: var(--secondary);
+  opacity: 0.3;
+  position: absolute;
+  top: -1rem;
+  left: -2rem;
+}
+
+.quoteText {
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.625;
+  font-style: italic;
+  margin-bottom: 1.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.quoteFooter {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.avatar {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--radius-full);
+  background-color: #334155;
+  overflow: hidden;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.authorName {
+  font-weight: 700;
+}
+
+.authorRole {
+  font-size: 0.75rem;
+  color: var(--on-primary-container);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.statCard {
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 2rem;
+  border-radius: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.statValue {
+  font-family: 'Manrope', sans-serif;
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.statLabel {
+  font-size: 0.875rem;
+  color: var(--on-primary-container);
+}
+
+@media (min-width: 768px) {
+  .offsetDown {
+    margin-top: 3rem;
+  }
+}
